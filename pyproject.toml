@@ -1,0 +1,4 @@
+[project]
+name = "dutog"
+version = "0.1.0"
+description = "dutog: compact sql utility for lock wait (python)"
